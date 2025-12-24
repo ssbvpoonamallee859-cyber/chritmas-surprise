@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Merry Christmas 🎄</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ffe6eb, #fff1c1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+
+    .start {
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .start h1 {
+      color: #c1121f;
+      margin-bottom: 10px;
+    }
+
+    .start p {
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 14px 28px;
+      border: none;
+      border-radius: 30px;
+      background: #c1121f;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #9b0f1a;
+    }
+
+    .card {
+      display: none;
+      background: white;
+      width: 85%;
+      max-width: 480px;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+      text-align: center;
+      animation: popUp 1s ease;
+    }
+
+    .card h2 {
+      color: #c1121f;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: #333;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    .heart {
+      font-size: 32px;
+      margin-top: 15px;
+      animation: beat 1.4s infinite;
+    }
+
+    @keyframes popUp {
+      from { transform: scale(0.6); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="start" id="start">
+    <h1>Hey you 🎄</h1>
+    <p>I made something small for you this Christmas</p>
+    <button class="btn" onclick="openCard()">Open the surprise 🎁</button>
+  </div>
+
+  <div class="card" id="card">
+    <h2>Merry Christmas ✨</h2>
+    <p>
+      I just wanted to say this in a simple, honest way.<br><br>
+
+      You have this quiet way of making things feel better —
+      like your presence alone brings warmth without even trying.<br><br>
+
+      This Christmas, I hope you get moments that make you smile,
+      days that feel peaceful, and reasons that remind you how special you are.<br><br>
+
+      Never forget how amazing you are, just by being yourself.
+      Someone out here is genuinely happy you exist 🤍
+    </p>
+    <div class="heart">❤️</div>
+  </div>
+
+  <script>
+    function openCard() {
+      document.getElementById("start").style.display = "none";
+      document.getElementById("card").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
